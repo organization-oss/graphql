@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "name": "contract-graphql",
+  "name": "graphql",
   "organization": "gardusi-gustavo",
   "layer": 2,
   "kind": "contract",

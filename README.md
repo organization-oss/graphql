@@ -1,4 +1,4 @@
-# contract-graphql
+# graphql
 
 Pure GraphQL SDL contract registry.
 
